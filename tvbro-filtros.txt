@@ -1,0 +1,11 @@
+[Adblock Plus 2.0]
+! Title: Mi lista TV Bro
+! Version: 2026.12.27
+! Expires: 1 days
+! Formato: una regla por linea -> ||dominio.com^
+
+||deductgreedyheadroom.com^
+||inkvm.com^
+||ablelaunchshorts.com^
+||juicyads.com^
+||juicyads.rocks^
