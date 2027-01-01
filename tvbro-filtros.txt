@@ -17,3 +17,9 @@
 ||embed69.org/bw.xml
 *$image,third-party,domain=flixlatam.com|embed69.org
 @@||tmdb.org^$image
+||franecki.net^
+||pncloudfl.com^
+||reichelcormier.bid^
+||godsave.lgbt^
+||bashirian.biz^
+||quickcore.fun^
