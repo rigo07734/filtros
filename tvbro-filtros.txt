@@ -15,3 +15,5 @@
 ||fedoq.com^
 ||rtmark.net^
 ||embed69.org/bw.xml
+*$image,third-party,domain=flixlatam.com|embed69.org
+@@||tmdb.org^$image
